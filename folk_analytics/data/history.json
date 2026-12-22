@@ -1988,6 +1988,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-5284515",
+      "name": "Mon Laferte",
+      "followers": 712460,
+      "monthly_listeners": 0,
+      "popularity": 53,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:07+00:00",
+      "albums": 67,
+      "top_track_rank": 527194,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-259": [
@@ -3976,6 +3990,20 @@
       "captured_at": "2026-12-21T14:49:40+00:00",
       "albums": 38,
       "top_track_rank": 895134,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-259",
+      "name": "Michael Jackson",
+      "followers": 13385208,
+      "monthly_listeners": 0,
+      "popularity": 90,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:08+00:00",
+      "albums": 38,
+      "top_track_rank": 897932,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -5970,6 +5998,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-216346095",
+      "name": "Tito Double P",
+      "followers": 168195,
+      "monthly_listeners": 0,
+      "popularity": 60,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:08+00:00",
+      "albums": 60,
+      "top_track_rank": 604945,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-80365122": [
@@ -7958,6 +8000,20 @@
       "captured_at": "2026-12-21T14:49:41+00:00",
       "albums": 55,
       "top_track_rank": 661809,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-80365122",
+      "name": "Peso Pluma",
+      "followers": 516130,
+      "monthly_listeners": 0,
+      "popularity": 65,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:09+00:00",
+      "albums": 55,
+      "top_track_rank": 648406,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -9952,6 +10008,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-11289472",
+      "name": "Rauw Alejandro",
+      "followers": 2152049,
+      "monthly_listeners": 0,
+      "popularity": 71,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:10+00:00",
+      "albums": 168,
+      "top_track_rank": 711263,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-5078097": [
@@ -11940,6 +12010,20 @@
       "captured_at": "2026-12-21T14:49:43+00:00",
       "albums": 31,
       "top_track_rank": 623417,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-5078097",
+      "name": "Joji",
+      "followers": 569459,
+      "monthly_listeners": 0,
+      "popularity": 60,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:10+00:00",
+      "albums": 31,
+      "top_track_rank": 603687,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -13934,6 +14018,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-10583405",
+      "name": "Bad Bunny",
+      "followers": 8132402,
+      "monthly_listeners": 0,
+      "popularity": 90,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:11+00:00",
+      "albums": 92,
+      "top_track_rank": 896181,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-54047652": [
@@ -15922,6 +16020,20 @@
       "captured_at": "2026-12-21T14:49:44+00:00",
       "albums": 62,
       "top_track_rank": 582732,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-54047652",
+      "name": "Junior H",
+      "followers": 773498,
+      "monthly_listeners": 0,
+      "popularity": 57,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:12+00:00",
+      "albums": 62,
+      "top_track_rank": 572613,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -17916,6 +18028,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-1060794",
+      "name": "ZELL",
+      "followers": 1911,
+      "monthly_listeners": 0,
+      "popularity": 14,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:13+00:00",
+      "albums": 145,
+      "top_track_rank": 138415,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-13916083": [
@@ -19907,6 +20033,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-13916083",
+      "name": "Fuerza Regida",
+      "followers": 752899,
+      "monthly_listeners": 0,
+      "popularity": 73,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:14+00:00",
+      "albums": 123,
+      "top_track_rank": 734978,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-203754947": [
@@ -21895,6 +22035,20 @@
       "captured_at": "2026-12-21T14:49:46+00:00",
       "albums": 80,
       "top_track_rank": 474387,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-203754947",
+      "name": "El De Las R's",
+      "followers": 5636,
+      "monthly_listeners": 0,
+      "popularity": 44,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:14+00:00",
+      "albums": 80,
+      "top_track_rank": 440681,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -23890,6 +24044,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-412",
+      "name": "Queen",
+      "followers": 12921072,
+      "monthly_listeners": 0,
+      "popularity": 87,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:15+00:00",
+      "albums": 96,
+      "top_track_rank": 867688,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-11554747": [
@@ -25881,6 +26049,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-11554747",
+      "name": "Young Cister",
+      "followers": 16227,
+      "monthly_listeners": 0,
+      "popularity": 34,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:16+00:00",
+      "albums": 76,
+      "top_track_rank": 342505,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-1020109": [
@@ -27867,6 +28049,20 @@
       "popularity": 69,
       "source": "deezer",
       "captured_at": "2026-12-21T14:49:48+00:00",
+      "albums": 59,
+      "top_track_rank": 687671,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-1020109",
+      "name": "Black Eyed Peas",
+      "followers": 6138691,
+      "monthly_listeners": 0,
+      "popularity": 69,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:17+00:00",
       "albums": 59,
       "top_track_rank": 687671,
       "unavailable_metrics": [
@@ -29863,6 +30059,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-106990182",
+      "name": "Ivan Cornejo",
+      "followers": 55514,
+      "monthly_listeners": 0,
+      "popularity": 42,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:18+00:00",
+      "albums": 20,
+      "top_track_rank": 417144,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-120626712": [
@@ -31851,6 +32061,20 @@
       "captured_at": "2026-12-21T14:49:50+00:00",
       "albums": 70,
       "top_track_rank": 516189,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-120626712",
+      "name": "Calle 24",
+      "followers": 80428,
+      "monthly_listeners": 0,
+      "popularity": 49,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:18+00:00",
+      "albums": 70,
+      "top_track_rank": 488989,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -33845,6 +34069,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-4050205",
+      "name": "The Weeknd",
+      "followers": 14891931,
+      "monthly_listeners": 0,
+      "popularity": 93,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:19+00:00",
+      "albums": 91,
+      "top_track_rank": 934301,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-12317948": [
@@ -35833,6 +36071,20 @@
       "captured_at": "2026-12-21T14:49:51+00:00",
       "albums": 58,
       "top_track_rank": 149327,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-12317948",
+      "name": "Rojuu",
+      "followers": 13619,
+      "monthly_listeners": 0,
+      "popularity": 15,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:20+00:00",
+      "albums": 58,
+      "top_track_rank": 146116,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -37827,6 +38079,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-10275016",
+      "name": "kensuke ushio",
+      "followers": 6771,
+      "monthly_listeners": 0,
+      "popularity": 26,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:20+00:00",
+      "albums": 36,
+      "top_track_rank": 259998,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-429675": [
@@ -39815,6 +40081,20 @@
       "captured_at": "2026-12-21T14:49:53+00:00",
       "albums": 38,
       "top_track_rank": 855176,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-429675",
+      "name": "Bruno Mars",
+      "followers": 12927172,
+      "monthly_listeners": 0,
+      "popularity": 81,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:21+00:00",
+      "albums": 38,
+      "top_track_rank": 809572,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -41809,6 +42089,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-15304117",
+      "name": "Natanael Cano",
+      "followers": 1154222,
+      "monthly_listeners": 0,
+      "popularity": 59,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:22+00:00",
+      "albums": 105,
+      "top_track_rank": 586388,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-6123": [
@@ -43797,6 +44091,20 @@
       "captured_at": "2026-12-21T14:49:54+00:00",
       "albums": 50,
       "top_track_rank": 580441,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-6123",
+      "name": "Luis Miguel",
+      "followers": 1938152,
+      "monthly_listeners": 0,
+      "popularity": 59,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:23+00:00",
+      "albums": 50,
+      "top_track_rank": 591748,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -45791,6 +46099,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-246791",
+      "name": "Drake",
+      "followers": 24176026,
+      "monthly_listeners": 0,
+      "popularity": 85,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:24+00:00",
+      "albums": 96,
+      "top_track_rank": 852001,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-9695086": [
@@ -47779,6 +48101,20 @@
       "captured_at": "2026-12-21T14:49:56+00:00",
       "albums": 11,
       "top_track_rank": 395192,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-9695086",
+      "name": "Jósean Log",
+      "followers": 107085,
+      "monthly_listeners": 0,
+      "popularity": 39,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:24+00:00",
+      "albums": 11,
+      "top_track_rank": 391272,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -49773,6 +50109,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-130977392",
+      "name": "Chuyin",
+      "followers": 17566,
+      "monthly_listeners": 0,
+      "popularity": 42,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:25+00:00",
+      "albums": 24,
+      "top_track_rank": 416036,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-178008437": [
@@ -51761,6 +52111,20 @@
       "captured_at": "2026-12-21T14:49:57+00:00",
       "albums": 13,
       "top_track_rank": 613660,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-178008437",
+      "name": "NewJeans",
+      "followers": 363057,
+      "monthly_listeners": 0,
+      "popularity": 62,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:26+00:00",
+      "albums": 13,
+      "top_track_rank": 622685,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -53755,6 +54119,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-310260",
+      "name": "Stromae",
+      "followers": 3521950,
+      "monthly_listeners": 0,
+      "popularity": 66,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:26+00:00",
+      "albums": 18,
+      "top_track_rank": 658601,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-5382747": [
@@ -55743,6 +56121,20 @@
       "captured_at": "2026-12-21T14:49:59+00:00",
       "albums": 40,
       "top_track_rank": 805486,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-5382747",
+      "name": "Pomme",
+      "followers": 468527,
+      "monthly_listeners": 0,
+      "popularity": 80,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:27+00:00",
+      "albums": 40,
+      "top_track_rank": 801440,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -57737,6 +58129,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-71835",
+      "name": "José José",
+      "followers": 1233136,
+      "monthly_listeners": 0,
+      "popularity": 50,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:28+00:00",
+      "albums": 68,
+      "top_track_rank": 502415,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-4649104": [
@@ -59728,6 +60134,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-4649104",
+      "name": "Tainy",
+      "followers": 373393,
+      "monthly_listeners": 0,
+      "popularity": 60,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:28+00:00",
+      "albums": 49,
+      "top_track_rank": 604562,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-134790": [
@@ -61714,6 +62134,20 @@
       "popularity": 89,
       "source": "deezer",
       "captured_at": "2026-12-21T14:50:01+00:00",
+      "albums": 41,
+      "top_track_rank": 889103,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-134790",
+      "name": "Tame Impala",
+      "followers": 1199823,
+      "monthly_listeners": 0,
+      "popularity": 89,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:29+00:00",
       "albums": 41,
       "top_track_rank": 889103,
       "unavailable_metrics": [
@@ -63710,6 +64144,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-161553",
+      "name": "TWICE",
+      "followers": 1378459,
+      "monthly_listeners": 0,
+      "popularity": 59,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:30+00:00",
+      "albums": 92,
+      "top_track_rank": 586156,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-180": [
@@ -65701,6 +66149,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-180",
+      "name": "ABBA",
+      "followers": 3227208,
+      "monthly_listeners": 0,
+      "popularity": 81,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:30+00:00",
+      "albums": 31,
+      "top_track_rank": 812379,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-5620251": [
@@ -67687,6 +68149,20 @@
       "popularity": 51,
       "source": "deezer",
       "captured_at": "2026-12-21T14:50:04+00:00",
+      "albums": 58,
+      "top_track_rank": 512822,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-5620251",
+      "name": "C. Tangana",
+      "followers": 185261,
+      "monthly_listeners": 0,
+      "popularity": 51,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:31+00:00",
       "albums": 58,
       "top_track_rank": 512822,
       "unavailable_metrics": [
@@ -69683,6 +70159,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-4495513",
+      "name": "Travis Scott",
+      "followers": 3180166,
+      "monthly_listeners": 0,
+      "popularity": 82,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:32+00:00",
+      "albums": 66,
+      "top_track_rank": 824633,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-3214": [
@@ -71671,6 +72161,20 @@
       "captured_at": "2026-12-21T14:50:05+00:00",
       "albums": 11,
       "top_track_rank": 540915,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-3214",
+      "name": "Caifanes",
+      "followers": 859791,
+      "monthly_listeners": 0,
+      "popularity": 54,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:33+00:00",
+      "albums": 11,
+      "top_track_rank": 542114,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -73665,6 +74169,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-1272674",
+      "name": "Romeo Santos",
+      "followers": 3910751,
+      "monthly_listeners": 0,
+      "popularity": 64,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:34+00:00",
+      "albums": 29,
+      "top_track_rank": 640975,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-4479": [
@@ -75656,6 +76174,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-4479",
+      "name": "Alejandro Sanz",
+      "followers": 1419533,
+      "monthly_listeners": 0,
+      "popularity": 51,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:34+00:00",
+      "albums": 93,
+      "top_track_rank": 513926,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-7543848": [
@@ -77642,6 +78174,20 @@
       "popularity": 74,
       "source": "deezer",
       "captured_at": "2026-12-21T14:50:07+00:00",
+      "albums": 41,
+      "top_track_rank": 740904,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-7543848",
+      "name": "Post Malone",
+      "followers": 4238847,
+      "monthly_listeners": 0,
+      "popularity": 74,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:35+00:00",
       "albums": 41,
       "top_track_rank": 740904,
       "unavailable_metrics": [
@@ -79638,6 +80184,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-1194083",
+      "name": "Tyler, The Creator",
+      "followers": 1408971,
+      "monthly_listeners": 0,
+      "popularity": 70,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:36+00:00",
+      "albums": 33,
+      "top_track_rank": 695629,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-10580067": [
@@ -81626,6 +82186,20 @@
       "captured_at": "2026-12-21T14:50:09+00:00",
       "albums": 92,
       "top_track_rank": 500418,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-10580067",
+      "name": "rels b",
+      "followers": 947052,
+      "monthly_listeners": 0,
+      "popularity": 51,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:37+00:00",
+      "albums": 92,
+      "top_track_rank": 506413,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -83620,6 +84194,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-9635624",
+      "name": "Billie Eilish",
+      "followers": 9352952,
+      "monthly_listeners": 0,
+      "popularity": 89,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:37+00:00",
+      "albums": 32,
+      "top_track_rank": 892761,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-6853403": [
@@ -85608,6 +86196,20 @@
       "captured_at": "2026-12-21T14:50:10+00:00",
       "albums": 55,
       "top_track_rank": 655014,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-6853403",
+      "name": "21 Savage",
+      "followers": 1547231,
+      "monthly_listeners": 0,
+      "popularity": 62,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:38+00:00",
+      "albums": 55,
+      "top_track_rank": 622942,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -87602,6 +88204,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-10830710",
+      "name": "Miki Matsubara",
+      "followers": 38080,
+      "monthly_listeners": 0,
+      "popularity": 36,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:39+00:00",
+      "albums": 25,
+      "top_track_rank": 357592,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-4552301": [
@@ -89590,6 +90206,20 @@
       "captured_at": "2026-12-21T14:50:12+00:00",
       "albums": 40,
       "top_track_rank": 437820,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-4552301",
+      "name": "Anri",
+      "followers": 17979,
+      "monthly_listeners": 0,
+      "popularity": 45,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:40+00:00",
+      "albums": 40,
+      "top_track_rank": 448244,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -91584,6 +92214,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-54216232",
+      "name": "Dillom",
+      "followers": 64211,
+      "monthly_listeners": 0,
+      "popularity": 23,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:40+00:00",
+      "albums": 38,
+      "top_track_rank": 231578,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-1307319": [
@@ -93572,6 +94216,20 @@
       "captured_at": "2026-12-21T14:50:13+00:00",
       "albums": 48,
       "top_track_rank": 400049,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-1307319",
+      "name": "Cuco",
+      "followers": 218799,
+      "monthly_listeners": 0,
+      "popularity": 37,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:41+00:00",
+      "albums": 48,
+      "top_track_rank": 371460,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
@@ -95566,6 +96224,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-617",
+      "name": "Frank Sinatra",
+      "followers": 2496239,
+      "monthly_listeners": 0,
+      "popularity": 80,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:42+00:00",
+      "albums": 89,
+      "top_track_rank": 802988,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-1": [
@@ -97557,6 +98229,20 @@
       "unavailable_metrics": [
         "monthly_listeners"
       ]
+    },
+    {
+      "artist_id": "DZ-1",
+      "name": "The Beatles",
+      "followers": 8209082,
+      "monthly_listeners": 0,
+      "popularity": 78,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:43+00:00",
+      "albums": 52,
+      "top_track_rank": 784870,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
     }
   ],
   "DZ-12246": [
@@ -99545,6 +100231,20 @@
       "captured_at": "2026-12-21T14:50:16+00:00",
       "albums": 120,
       "top_track_rank": 825000,
+      "unavailable_metrics": [
+        "monthly_listeners"
+      ]
+    },
+    {
+      "artist_id": "DZ-12246",
+      "name": "Taylor Swift",
+      "followers": 12827598,
+      "monthly_listeners": 0,
+      "popularity": 82,
+      "source": "deezer",
+      "captured_at": "2026-12-22T13:48:43+00:00",
+      "albums": 120,
+      "top_track_rank": 818956,
       "unavailable_metrics": [
         "monthly_listeners"
       ]
